@@ -1,0 +1,28 @@
+<?php
+// formAdd.php : formulaire d'insertion (Exo 13)
+// Envoi de requete HTTP avec POST, slide 91
+// Les name/id doivent correspondre exactement a l'enonce
+?>
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Ajouter une personne</title>
+</head>
+<body>
+    <form action="addPerson.php" method="POST">
+        <label for="form_nom">Nom:</label>
+        <input type="text" name="valNom" id="form_nom" required /><br><br>
+
+        <label for="form_prenom">Prénom:</label>
+        <input type="text" name="valPrenom" id="form_prenom" required /><br><br>
+
+        <label for="form_points">Points:</label>
+        <input type="number" step="any" name="valPoints" id="form_points" required /><br><br>
+
+        <input type="submit" value="Ajouter" />
+        <!-- Annuler : retour a index.php sans envoyer le formulaire (pas de formulaire imbrique) -->
+        <button type="submit" formaction="index.php" formmethod="GET" formnovalidate>Annuler</button>
+    </form>
+</body>
+</html>
